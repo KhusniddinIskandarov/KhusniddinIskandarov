@@ -28,7 +28,7 @@
 
 | 🌐 Connect | 🛠️ Featured Projects |
 |-----------|--------------------|
-| 🌎 [Portfolio](https://yourportfolio.com)<br> 💼 [LinkedIn](https://www.linkedin.com/in/khusniddiniskandarov)<br> 📷 [Instagram](https://www.instagram.com/khusniddiniskandarov)<br> 💬 [Telegram](https://t.me/khusniddiniskandarov)<br> 📧 [Email](mailto:kh.sh.iskandarov@gmail.com) | - 🔗 [🌱 Plants Website](https://khusniddin-plants-website.vercel.app) ——> 📂 [Full Repositorie](https://github.com/KhusniddinIskandarov/plants-website) —> 📂 [showcase](https://github.com/KhusniddinIskandarov/plants-website-showcase) —> 📂 [Tags & Releases](https://github.com/KhusniddinIskandarov/plants-website/tags) <br>- 🔗 [Portfolio](https://github.com/yourusername/portfolio) — Built with **React & TailwindCSS**, responsive and modern design. |
+| 🌎 [Portfolio](https://modular-portfolio-structure.vercel.app)<br> 💼 [LinkedIn](https://www.linkedin.com/in/khusniddiniskandarov)<br> 📷 [Instagram](https://www.instagram.com/khusniddiniskandarov)<br> 💬 [Telegram](https://t.me/khusniddiniskandarov)<br> 📧 [Email](mailto:kh.sh.iskandarov@gmail.com) | - 🔗 [🌱 Plants Website](https://khusniddin-plants-website.vercel.app) — [Full Repository](https://github.com/KhusniddinIskandarov/plants-website) · [Showcase](https://github.com/KhusniddinIskandarov/plants-website-showcase) · [Releases](https://github.com/KhusniddinIskandarov/plants-website/tags) <br>- 🔗 [⚛️ Frontend Quiz (React)](https://awesome-frontend-quiz-using-react.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React) · **React + Vite + Router**<br>- 🔗 [📝 CRUD Todo List](https://crud-todo-list-in-js.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/CRUD-Todo-LIST-in-JS) · **JavaScript CRUD**<br>- 🔗 [🌤️ Weather App](https://khusniddin-iskandarov-weather.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather) · **OpenWeather API**<br>- 🔗 [👤 Random User Generator](https://random-user-generator-in-js.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/RANDOM-USER-GENERATOR-in-JS) · **Fetch API + Filter**<br>- 🔗 [📰 My Articles (React)](https://a-project-made-in-react-using-react-router-dom-my-articles.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/A-project-made-in-React-using-React-Router-DOM-My-Articles) · **React Router**<br>- 🔗 [🌐 NATO Homepage](https://nato-homepage-websayt-in-sass-html.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/NATO-Homepage-websayt-in-SASS-HTML-JavaScript) · **SASS + HTML + JS** |
 
 ---
 
@@ -91,11 +91,6 @@
 </p>
 
 ---
-
-<!-- Contribution Diagram -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KhusniddinIskandarov&theme=dracula" alt="Khusniddin's Github Activity Graph">
-</p>
 
 <!-- Closing statement -->
 <p align="center">
