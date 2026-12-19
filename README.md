@@ -1,12 +1,12 @@
 <!-- Profile Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello+There+👋&height=100&section=header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&fontColor=ffffff&text=Hello+There+👋&height=120&fontSize=42&section=header"/>
 </p>
 
 <!-- Typing SVG -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=500&height=100&lines=Welcome+To+My+Github+Profile;Find+Out+My+Projects+Here..." alt="Typing SVG">
+  <a href="https://github.com/KhusniddinIskandarov">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&color=2563EB&size=22&center=true&vCenter=true&width=600&height=50&lines=Frontend+Developer+%7C+React+%C2%B7+Vite+%C2%B7+JavaScript;33%2B+Live+Projects+Deployed+on+Vercel" alt="Typing SVG">
   </a>
 </p>
 
@@ -168,7 +168,7 @@
 
 <!-- Closing statement -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Take+Care&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&fontColor=ffffff&text=Take+Care&height=120&fontSize=36&section=footer"/>
 </p>
 
 
