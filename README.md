@@ -22,13 +22,59 @@
 
 ---
 
-<h1 align="center">
- 💡 Feel free to reach out for collaboration or job opportunities!
-</h1>
+<h2 align="center">💡 Feel free to reach out for collaboration or job opportunities!</h2>
 
-| 🌐 Connect | 🛠️ Featured Projects |
-|-----------|--------------------|
-| 🌎 [Portfolio](https://modular-portfolio-structure.vercel.app)<br> 💼 [LinkedIn](https://www.linkedin.com/in/khusniddiniskandarov)<br> 📷 [Instagram](https://www.instagram.com/khusniddiniskandarov)<br> 💬 [Telegram](https://t.me/khusniddiniskandarov)<br> 📧 [Email](mailto:kh.sh.iskandarov@gmail.com) | - 🔗 [🌱 Plants Website](https://khusniddin-plants-website.vercel.app) — [Full Repository](https://github.com/KhusniddinIskandarov/plants-website) · [Showcase](https://github.com/KhusniddinIskandarov/plants-website-showcase) · [Releases](https://github.com/KhusniddinIskandarov/plants-website/tags) <br>- 🔗 [⚛️ Frontend Quiz (React)](https://awesome-frontend-quiz-using-react.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React) · **React + Vite + Router**<br>- 🔗 [📝 CRUD Todo List](https://crud-todo-list-in-js.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/CRUD-Todo-LIST-in-JS) · **JavaScript CRUD**<br>- 🔗 [🌤️ Weather App](https://khusniddin-iskandarov-weather.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather) · **OpenWeather API**<br>- 🔗 [👤 Random User Generator](https://random-user-generator-in-js.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/RANDOM-USER-GENERATOR-in-JS) · **Fetch API + Filter**<br>- 🔗 [📰 My Articles (React)](https://my-articles-react.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/A-project-made-in-React-using-React-Router-DOM-My-Articles) · **React Router**<br>- 🔗 [🌐 NATO Homepage](https://nato-homepage-websayt-in-sass-html.vercel.app) — [Repository](https://github.com/KhusniddinIskandarov/NATO-Homepage-websayt-in-SASS-HTML-JavaScript) · **SASS + HTML + JS** |
+<p align="center">
+  <a href="https://modular-portfolio-structure.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/khusniddiniskandarov"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://t.me/khusniddiniskandarov"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="https://www.instagram.com/khusniddiniskandarov"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:kh.sh.iskandarov@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+---
+
+## 🚀 Featured Live Projects
+
+### 🌱 Flagship & ⚛️ React / Vite
+| Project | Tech Stack | Links |
+|---|---|---|
+| **Plants Website** | Vite · TailwindCSS · Modular JS | [Live Demo](https://khusniddin-plants-website.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/plants-website) · [Showcase](https://github.com/KhusniddinIskandarov/plants-website-showcase) · [Releases](https://github.com/KhusniddinIskandarov/plants-website/tags) |
+| **Awesome Frontend Quiz** | React · React Router · Vite | [Live Demo](https://awesome-frontend-quiz-using-react.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React) |
+| **My Articles** | React · React Router DOM | [Live Demo](https://my-articles-react.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/A-project-made-in-React-using-React-Router-DOM-My-Articles) |
+| **React User Data Form** | React · Hooks · Forms | [Live Demo](https://react-user-data-form.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/An-Interface-for-receiving-data-from-the-user-made-in-React) |
+| **Awesome Modal** | React · Hooks · Dynamic CSS | [Live Demo](https://awesome-modal-react.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Awesome-Modal-using-React-event-form-hooks-events-dynamic-css) |
+
+### ⚡ JavaScript Apps & APIs
+| Project | Focus | Links |
+|---|---|---|
+| **CRUD Todo List** | LocalStorage · Full CRUD | [Live Demo](https://crud-todo-list-in-js.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/CRUD-Todo-LIST-in-JS) |
+| **Weather App** | OpenWeather REST API | [Live Demo](https://khusniddin-iskandarov-weather.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather) |
+| **Random User Generator** | Fetch API · Search & Filter | [Live Demo](https://random-user-generator-in-js.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/RANDOM-USER-GENERATOR-in-JS) |
+| **Pig Game** | Game Logic · DOM State | [Live Demo](https://pig-game-mini.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Pig-Game-mini) |
+| **PingPong ScoreKeeper** | Score Logic · Bootstrap | [Live Demo](https://ping-pong-mini-game.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/PingPong-mini-game) |
+| **Random Quote Generator** | JS · Dynamic UI | [Live Demo](https://random-quote-generator-khusniddin.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Random-Quote-Generator) |
+| **Random Gradient Color** | CSS Gradients · JS | [Live Demo](https://random-gradient-color-khusniddin.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Random-Gradient-Color) |
+
+### 🎨 SASS Websites (6)
+| Project | Tech | Links |
+|---|---|---|
+| **NATO Homepage** | SASS · HTML · JS | [Live Demo](https://nato-homepage-websayt-in-sass-html.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/NATO-Homepage-websayt-in-SASS-HTML-JavaScript) |
+| **Oxford University** | SASS · HTML | [Live Demo](https://oxford-university-websayt-1-page-in.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Oxford-University-websayt-1-page-in-SASS-HTML) |
+| **Harvard University** | SASS · HTML | [Live Demo](https://harvard-university-websayt-1-page-i.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Harvard-University-websayt-1-page-in-SASS-HTML) |
+| **Stanford University** | SASS · HTML | [Live Demo](https://stanforf-university-websayt-1-page.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Stanforf-University-websayt-1-page-in-SASS-HTML) |
+| **TOURISM Website** | SASS · HTML | [Live Demo](https://tourism-website-sass.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/TOURISM-website-1-page-in-SASS-HTML) |
+| **LOGO Website** | SASS · HTML | [Live Demo](https://logo-website-sass.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/LOGO-websayt-1-page-in-SASS-HTML) |
+
+### 🌐 Multi-page & Creative UI
+| Project | Details | Links |
+|---|---|---|
+| **Disney (8 Pages)** | Multi-page HTML/CSS/JS | [Live Demo](https://disney-8-pages-css.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/css__portfolio-3) |
+| **Glozzom (6 Pages)** | Bootstrap · Multi-page | [Live Demo](https://glozzom-6-pages.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Glozzom-is-a-beautiful-website-with-6-pages.) |
+| **SASHA (3 Pages)** | HTML · CSS · JS | [Live Demo](https://sasha-websayt-3-pages-in-html-css-j.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/SASHA-websayt-3-pages-in-HTML-CSS-JAVASCRIPT) |
+| **Connect (One-page)** | Bootstrap · Responsive | [Live Demo](https://connect-one-page-site.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/A-one-page-website-with-a-great-look) |
+| **Live Time Matrix** | HTML5 Canvas · Day/Night | [Live Demo](https://live-time-matrix-background.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Live-Time-Matrix-Background) |
+| **Unique 3D Pyramid** | 3D CSS · JS Animation | [Live Demo](https://unique-pyramid-3d.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Unique-Pyramid-3D-Animated-using-Html-CSS-JavaScript) |
 
 ---
 
