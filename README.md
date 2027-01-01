@@ -48,7 +48,7 @@ I'm a self-taught frontend developer from Uzbekistan. I've been learning web dev
         <img src="https://hhcdn.ru/icms/10327046.svg" width="16" height="16" align="absmiddle" alt="HeadHunter logo" />&nbsp; <a href="https://tashkent.hh.uz/resume/6982096cff119249570039ed1f646f776f6864">HeadHunter</a>
       </td>
       <td align="left" valign="top">
-        💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br><br>
+        💼 <strong>Personal Portfolio</strong> (HTML, Tailwind CSS, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br><br>
         🧩 <strong>Frontend Quiz</strong> (React, React Router, Vite) — <a href="https://awesome-frontend-quiz-using-react.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React">Code</a><br>
         📝 <strong>React User Form</strong> (React, Vite) — <a href="https://react-user-data-form.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/An-Interface-for-receiving-data-from-the-user-made-in-React">Code</a><br>
         🌱 <strong>Plants Website</strong> (HTML, Tailwind CSS, Vite) — <a href="https://khusniddin-plants-website.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/plants-website">Code</a><br>
@@ -71,7 +71,7 @@ I'm a self-taught frontend developer from Uzbekistan. I've been learning web dev
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white&gradient=purple,indigo"/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&gradient=cyan,blue"/>
   <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white&gradient=cyan,blue"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white&gradient=cyan,blue"/>
   <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white"/>
 
 </p>
