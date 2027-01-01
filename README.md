@@ -44,7 +44,8 @@ I'm a self-taught frontend developer from Uzbekistan. I've been learning web dev
         💼&nbsp; <a href="https://www.linkedin.com/in/khusniddiniskandarov">LinkedIn</a><br>
         📸&nbsp; <a href="https://www.instagram.com/khusniddiniskandarov">Instagram</a><br>
         <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="16" height="16" align="absmiddle" alt="Telegram logo" />&nbsp; <a href="https://t.me/khusniddiniskandarov">Telegram</a><br>
-        📧&nbsp; <a href="mailto:kh.sh.iskandarov@gmail.com">Email</a>
+        📧&nbsp; <a href="mailto:kh.sh.iskandarov@gmail.com">Email</a><br>
+        🔎&nbsp; <a href="https://tashkent.hh.uz/resume/6982096cff119249570039ed1f646f776f6864">HeadHunter</a>
       </td>
       <td align="left" valign="top">
         💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br><br>
