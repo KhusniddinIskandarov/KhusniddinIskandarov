@@ -30,9 +30,31 @@ Self-taught **Junior Frontend Developer** from Uzbekistan. Learning frontend dev
  💡 Feel free to reach out for collaboration or job opportunities!
 </h1>
 
-| 🌐 Connect | 🛠️ Featured Projects |
-|-----------|--------------------|
-| 🌐 [**Portfolio**](https://modular-portfolio-structure.vercel.app)<br><br>💼 [LinkedIn](https://www.linkedin.com/in/khusniddiniskandarov)<br> 📷 [Instagram](https://www.instagram.com/khusniddiniskandarov)<br> 💬 [Telegram](https://t.me/khusniddiniskandarov)<br> 📧 [Email](mailto:kh.sh.iskandarov@gmail.com) | 💼 **Personal Portfolio** (HTML, Tailwind, Vite) — [Live](https://modular-portfolio-structure.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/modular-portfolio-structure)<br><br>🌱 **Plants Website** (HTML, Tailwind, Vite) — [Live](https://khusniddin-plants-website.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/plants-website)<br>🧩 **Frontend Quiz** (React, React Router, Vite) — [Live](https://awesome-frontend-quiz-using-react.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React)<br>🌦️ **Weather App** (JS, REST API, Fetch) — [Live](https://khusniddin-iskandarov-weather.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather) |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="260">🌐 Connect</th>
+      <th align="left" width="640">🛠️ Featured Projects</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left" valign="top">
+        🌐 <a href="https://modular-portfolio-structure.vercel.app"><strong>Portfolio</strong></a><br><br>
+        💼 <a href="https://www.linkedin.com/in/khusniddiniskandarov">LinkedIn</a><br>
+        📸 <a href="https://www.instagram.com/khusniddiniskandarov">Instagram</a><br>
+        ✈️ <a href="https://t.me/khusniddiniskandarov">Telegram</a><br>
+        📧 <a href="mailto:kh.sh.iskandarov@gmail.com">Email</a>
+      </td>
+      <td align="left" valign="top">
+        💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/modular-portfolio-structure">Code</a><br><br>
+        🌱 <strong>Plants Website</strong> (HTML, Tailwind, Vite) — <a href="https://khusniddin-plants-website.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/plants-website">Code</a><br>
+        🧩 <strong>Frontend Quiz</strong> (React, React Router, Vite) — <a href="https://awesome-frontend-quiz-using-react.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React">Code</a><br>
+        🌦️ <strong>Weather App</strong> (JS, REST API, Fetch) — <a href="https://khusniddin-iskandarov-weather.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather">Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
