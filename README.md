@@ -49,11 +49,11 @@ I'm a self-taught frontend developer from Uzbekistan. I've been learning web dev
       </td>
       <td align="left" valign="top">
         💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br><br>
-        🌱 <strong>Plants Website</strong> (HTML, Tailwind, Vite) — <a href="https://khusniddin-plants-website.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/plants-website">Code</a><br>
+        🌱 <strong>Plants Website</strong> (HTML, Tailwind CSS, Vite) — <a href="https://khusniddin-plants-website.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/plants-website">Code</a><br>
+        🌐 <strong>Glozzom</strong> (HTML, Bootstrap) — <a href="https://glozzom-6-pages.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Glozzom-is-a-beautiful-website-with-6-pages.">Code</a><br>
+        🎓 <strong>Harvard University Landing</strong> (HTML, Sass) — <a href="https://harvard-university-websayt-1-page-i.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Harvard-University-websayt-1-page-in-SASS-HTML">Code</a><br>
         🧩 <strong>Frontend Quiz</strong> (React, React Router, Vite) — <a href="https://awesome-frontend-quiz-using-react.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React">Code</a><br>
-        🌦️ <strong>Weather App</strong> (JS, REST API, Fetch) — <a href="https://khusniddin-iskandarov-weather.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather">Code</a><br>
-        ✅ <strong>CRUD Todo List</strong> (JavaScript, HTML, CSS) — <a href="https://crud-todo-list-in-js.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/CRUD-Todo-LIST-in-JS">Code</a><br>
-        📝 <strong>My Articles</strong> (React, React Router, Vite) — <a href="https://github.com/KhusniddinIskandarov/A-project-made-in-React-using-React-Router-DOM-My-Articles">Code</a>
+        📝 <strong>React User Form</strong> (React, Vite) — <a href="https://react-user-data-form.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/An-Interface-for-receiving-data-from-the-user-made-in-React">Code</a>
       </td>
     </tr>
   </tbody>
