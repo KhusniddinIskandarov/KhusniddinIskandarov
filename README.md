@@ -143,8 +143,6 @@ Self-taught **Junior Frontend Developer** from Uzbekistan. Learning frontend dev
   <img src="https://komarev.com/ghpvc/?username=KhusniddinIskandarov&style=for-the-badge&color=blue" alt="Profile Views"/>
 </p>
 
----
-
 <!-- Contribution Streak -->
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=KhusniddinIskandarov&theme=tokyonight" alt="Khusniddin's GitHub Streak Stats" />
