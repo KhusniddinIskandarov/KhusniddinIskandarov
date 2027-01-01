@@ -47,7 +47,7 @@ Self-taught **Junior Frontend Developer** from Uzbekistan. Learning frontend dev
         📧 <a href="mailto:kh.sh.iskandarov@gmail.com">Email</a>
       </td>
       <td align="left" valign="top">
-        💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/modular-portfolio-structure">Code</a><br><br>
+        💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br><br>
         🌱 <strong>Plants Website</strong> (HTML, Tailwind, Vite) — <a href="https://khusniddin-plants-website.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/plants-website">Code</a><br>
         🧩 <strong>Frontend Quiz</strong> (React, React Router, Vite) — <a href="https://awesome-frontend-quiz-using-react.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React">Code</a><br>
         🌦️ <strong>Weather App</strong> (JS, REST API, Fetch) — <a href="https://khusniddin-iskandarov-weather.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather">Code</a>
