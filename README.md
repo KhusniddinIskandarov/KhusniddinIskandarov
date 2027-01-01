@@ -47,10 +47,12 @@ I'm a self-taught frontend developer from Uzbekistan. I've been learning web dev
         📧&nbsp; <a href="mailto:kh.sh.iskandarov@gmail.com">Email</a>
       </td>
       <td align="left" valign="top">
-        🌱 <strong>Plants Website</strong> (HTML, Tailwind, Vite) — <a href="https://khusniddin-plants-website.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/plants-website">Code</a><br><br>
-        💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br>
+        💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br><br>
+        🌱 <strong>Plants Website</strong> (HTML, Tailwind, Vite) — <a href="https://khusniddin-plants-website.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/plants-website">Code</a><br>
         🧩 <strong>Frontend Quiz</strong> (React, React Router, Vite) — <a href="https://awesome-frontend-quiz-using-react.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React">Code</a><br>
-        🌦️ <strong>Weather App</strong> (JS, REST API, Fetch) — <a href="https://khusniddin-iskandarov-weather.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather">Code</a>
+        🌦️ <strong>Weather App</strong> (JS, REST API, Fetch) — <a href="https://khusniddin-iskandarov-weather.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather">Code</a><br>
+        ✅ <strong>CRUD Todo List</strong> (JavaScript, HTML, CSS) — <a href="https://crud-todo-list-in-js.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/CRUD-Todo-LIST-in-JS">Code</a><br>
+        📝 <strong>My Articles</strong> (React, React Router, Vite) — <a href="https://github.com/KhusniddinIskandarov/A-project-made-in-React-using-React-Router-DOM-My-Articles">Code</a>
       </td>
     </tr>
   </tbody>
