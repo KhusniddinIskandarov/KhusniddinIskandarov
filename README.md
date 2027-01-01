@@ -10,19 +10,19 @@
   </a>
 </p>
 
-## 🚀 Frontend Engineer delivering scalable, performant, and well-documented web applications with a focus on modular architecture, clean code, and reusable components.
+## 🚀 Khusniddin Iskandarov | Junior Frontend Developer
 
-Self-taught **Junior Frontend Developer** from Uzbekistan. Learning frontend development and building personal projects since February 2023. Looking for my first commercial role or a structured internship with mentorship, code review, and team tasks.
+I'm a self-taught frontend developer from Uzbekistan. I've been learning web development and building personal projects since February 2023. I'm looking for my first commercial role or a structured internship with mentorship, code review, and team tasks.
 
-## 🧠 About Me  
+## 🧠 About Me
 
-| 💻 Strong foundation in **HTML, CSS, JavaScript (ES6+)** | 🎨 Skilled in **TailwindCSS + modern UI styling** |
-|:---------------------------------------------------------|:-------------------------------------------------|
-| ⚛️ Building interactive UIs with **React & React Router** | 💅 Responsive styling with **Bootstrap & Sass/SCSS** |
-| ⚡ Experienced with **Vite-based workflows & performance optimization** | 🧩 Focused on **modular architecture, clean code & reusable components** |
-| 🔀 Version control workflow with **Git, GitHub & Git Flow** | 🔧 Workflow-conscious: **ESLint, Prettier, Husky, lint-staged, EditorConfig** integrated for clean commits |
-| 📝 Structured documentation discipline — maintaining **README.md, CHANGELOG.md, DEVLOG.md, DevNotes.md** | 🤖 Using **AI tools** for debugging & research while **verifying all code myself** |
-| 📈 Continuously learning and improving **frontend skills** | 🌍 Striving for **world-class engineering standards** |
+| 💻 Build responsive layouts with **HTML, CSS & JavaScript** | ⚛️ Create interactive views with **React & React Router** |
+|:-----------------------------------------------------------|:--------------------------------------------------------|
+| 🌱 Plants Website: responsive layout, slider & scroll effects | 🧩 Frontend Quiz: routing, answer feedback & scores |
+| 💼 Portfolio: organize projects and live demos | 🌦️ Weather App: Fetch API & async/await |
+| 🔀 Track changes with **Git & GitHub** | 🛠️ Use **Vite, ESLint & Prettier** in project workflows |
+| 📝 Document setup and features in **README files** | 🤖 Use AI for debugging and research; review and test suggestions |
+
 
 ---
 
@@ -47,8 +47,8 @@ Self-taught **Junior Frontend Developer** from Uzbekistan. Learning frontend dev
         📧&nbsp; <a href="mailto:kh.sh.iskandarov@gmail.com">Email</a>
       </td>
       <td align="left" valign="top">
-        💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br><br>
-        🌱 <strong>Plants Website</strong> (HTML, Tailwind, Vite) — <a href="https://khusniddin-plants-website.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/plants-website">Code</a><br>
+        🌱 <strong>Plants Website</strong> (HTML, Tailwind, Vite) — <a href="https://khusniddin-plants-website.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/plants-website">Code</a><br><br>
+        💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br>
         🧩 <strong>Frontend Quiz</strong> (React, React Router, Vite) — <a href="https://awesome-frontend-quiz-using-react.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React">Code</a><br>
         🌦️ <strong>Weather App</strong> (JS, REST API, Fetch) — <a href="https://khusniddin-iskandarov-weather.vercel.app">Live</a> · <a href="https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather">Code</a>
       </td>
