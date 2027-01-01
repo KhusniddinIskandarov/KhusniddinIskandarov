@@ -41,36 +41,44 @@
   <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white&gradient=pink,purple"/>
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white&gradient=purple,indigo"/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&gradient=cyan,blue"/>
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white"/>
   <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white&gradient=cyan,blue"/>
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white"/>
 
 </p>
 
-<h3 align="center">Tools: (Workflow & Utilities)</h3>
-<p align="center">
+@@ -96,6 +98,8 @@
    <!-- IDE & Version Control (asosiy) -->
   <img src="https://img.shields.io/badge/VSCode-007ACC?logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" />
   <!-- Runtime & Package Management -->
   <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=white" />
-  <!-- Classic Build Tools (eski, foundational) -->
-  <img src="https://img.shields.io/badge/Webpack-8DD6F9?logo=webpack&logoColor=black" />
-  <img src="https://img.shields.io/badge/Babel-F9DC3E?logo=babel&logoColor=black" />
-  <!-- Modern Build Tools (yangi) -->
-  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" />
-   <!-- Linting & Config -->
-  <img src="https://img.shields.io/badge/ESLint-4B32C3?logo=eslint&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prettier-F7B93E?logo=prettier&logoColor=black" />
-  <img src="https://img.shields.io/badge/eslint--config--prettier-000000?logo=eslint&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/Husky-000000?logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lint--staged-000000?logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/EditorConfig-FEFEFE?logo=editorconfig&logoColor=black" />
-  <!-- CSS Architecture -->
-  <img src="https://img.shields.io/badge/BEM-000000?logo=css3&logoColor=white" />
+@@ -117,48 +121,67 @@
    <!-- UI Libraries -->
   <img src="https://img.shields.io/badge/Swiper-6332F6?logo=swiper&logoColor=white" />
   <img src="https://img.shields.io/badge/ScrollReveal-FF6F61?logo=javascript&logoColor=white" />
+  <!-- Deployment & DevTools -->
+  <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chrome_DevTools-4285F4?logo=googlechrome&logoColor=white" />
+</p>
+
+<h3 align="center">AI & Productivity Tools</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Flow-34A853?logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Stitch-FBBC04?logo=google&logoColor=black" />
+  <img src="https://img.shields.io/badge/Google_Antigravity-1A73E8?logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Antigravity_IDE-0F172A?logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Roo_Code-6D28D9?logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cline-0EA5E9?logo=visualstudiocode&logoColor=white" />
 </p>
 
 
