@@ -33,8 +33,8 @@ Self-taught **Junior Frontend Developer** from Uzbekistan. Learning frontend dev
 <table>
   <thead>
     <tr>
-      <th align="left" width="260">🌐 Connect</th>
-      <th align="left" width="640">🛠️ Featured Projects</th>
+      <th align="center" width="260">🤝 Connect</th>
+      <th align="center" width="640">🛠️ Featured Projects</th>
     </tr>
   </thead>
   <tbody>
@@ -43,7 +43,7 @@ Self-taught **Junior Frontend Developer** from Uzbekistan. Learning frontend dev
         🌐 <a href="https://modular-portfolio-structure.vercel.app"><strong>Portfolio</strong></a><br><br>
         💼 <a href="https://www.linkedin.com/in/khusniddiniskandarov">LinkedIn</a><br>
         📸 <a href="https://www.instagram.com/khusniddiniskandarov">Instagram</a><br>
-        ✈️ <a href="https://t.me/khusniddiniskandarov">Telegram</a><br>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="16" height="16" alt="Telegram logo" /> <a href="https://t.me/khusniddiniskandarov">Telegram</a><br>
         📧 <a href="mailto:kh.sh.iskandarov@gmail.com">Email</a>
       </td>
       <td align="left" valign="top">
