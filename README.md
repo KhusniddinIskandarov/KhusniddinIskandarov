@@ -45,7 +45,7 @@ I'm a self-taught frontend developer. I've been learning web development and bui
 - Russian: B2
 - English: A1, currently improving
 
-<h2 align="center">🔗 Connect</h2>
+## Contact
 
 - [Portfolio](https://modular-portfolio-structure.vercel.app)
 - [LinkedIn](https://www.linkedin.com/in/khusniddiniskandarov)
