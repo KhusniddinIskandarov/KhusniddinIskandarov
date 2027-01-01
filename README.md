@@ -16,9 +16,11 @@
 
 | 💻 Strong foundation in **HTML, CSS, JavaScript (ES6+)** | 🎨 Skilled in **TailwindCSS + modern UI styling** |
 |:---------------------------------------------------------|:-------------------------------------------------|
+| ⚛️ Building interactive UIs with **React & React Router** | 💅 Responsive styling with **Bootstrap & Sass/SCSS** |
 | ⚡ Experienced with **Vite-based workflows & performance optimization** | 🧩 Focused on **modular architecture, clean code & reusable components** |
-| 📝 Professional in documentation discipline — maintaining **README.md, CHANGELOG.md, DEVLOG.md, DevNotes.md** | 🔧 Workflow-conscious: **ESLint, Prettier, Husky, lint-staged, EditorConfig** integrated for clean commits |
-| 📈 Continuously improving, contributing to open source | 🌍 Striving for **world-class engineering standards** |
+| 🔀 Version control workflow with **Git, GitHub & Git Flow** | 🔧 Workflow-conscious: **ESLint, Prettier, Husky, lint-staged, EditorConfig** integrated for clean commits |
+| 📝 Structured documentation discipline — maintaining **README.md, CHANGELOG.md, DEVLOG.md, DevNotes.md** | 🤖 Using **AI tools** for debugging & research while **verifying all code myself** |
+| 📈 Continuously learning and improving **frontend skills** | 🌍 Striving for **world-class engineering standards** |
 
 ---
 
