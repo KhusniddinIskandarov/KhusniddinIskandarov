@@ -41,10 +41,10 @@ Self-taught **Junior Frontend Developer** from Uzbekistan. Learning frontend dev
     <tr>
       <td align="left" valign="top">
         🌐 <a href="https://modular-portfolio-structure.vercel.app"><strong>Portfolio</strong></a><br><br>
-        💼 <a href="https://www.linkedin.com/in/khusniddiniskandarov">LinkedIn</a><br>
-        📸 <a href="https://www.instagram.com/khusniddiniskandarov">Instagram</a><br>
-        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="16" height="16" alt="Telegram logo" /> <a href="https://t.me/khusniddiniskandarov">Telegram</a><br>
-        📧 <a href="mailto:kh.sh.iskandarov@gmail.com">Email</a>
+        <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4bc.png?v8" width="16" height="16" align="middle" alt="" /> <a href="https://www.linkedin.com/in/khusniddiniskandarov">LinkedIn</a><br>
+        <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4f8.png?v8" width="16" height="16" align="middle" alt="" /> <a href="https://www.instagram.com/khusniddiniskandarov">Instagram</a><br>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="16" height="16" align="middle" alt="Telegram logo" /> <a href="https://t.me/khusniddiniskandarov">Telegram</a><br>
+        <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4e7.png?v8" width="16" height="16" align="middle" alt="" /> <a href="mailto:kh.sh.iskandarov@gmail.com">Email</a>
       </td>
       <td align="left" valign="top">
         💼 <strong>Personal Portfolio</strong> (HTML, Tailwind, Vite) — <a href="https://modular-portfolio-structure.vercel.app">Live</a><br><br>
