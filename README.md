@@ -1,32 +1,169 @@
-# Hi, I'm Khusniddin Iskandarov
+<!-- Profile Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello+There+👋&height=100&section=header"/>
+</p>
 
-Self-taught **Junior Frontend Developer** from Uzbekistan. I have been learning frontend development and building personal projects since February 2023.
+<!-- Typing SVG -->
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=500&height=100&lines=Welcome+To+My+Github+Profile;Find+Out+My+Projects+Here..." alt="Typing SVG">
+  </a>
+</p>
 
-I'm looking for my first commercial role or a structured internship with mentorship, code review, and team tasks.
+## 🚀 Frontend Engineer delivering scalable, performant, and well-documented web applications with a focus on modular architecture, clean code, and reusable components.
 
-## Tech Stack
-- **Core:** HTML5, CSS3, JavaScript (ES6+), DOM
-- **Frameworks & Styling:** React, React Router, Tailwind CSS, Sass/SCSS, Bootstrap
-- **APIs & Tooling:** REST API, Fetch API, Git, GitHub, Vite, npm, ESLint, Prettier
+## 🧠 About Me  
 
-I use AI tools to speed up debugging and documentation research, while reading, verifying, and understanding all code myself.
+| 💻 Strong foundation in **HTML, CSS, JavaScript (ES6+)** | 🎨 Skilled in **TailwindCSS + modern UI styling** |
+|:---------------------------------------------------------|:-------------------------------------------------|
+| ⚡ Experienced with **Vite-based workflows & performance optimization** | 🧩 Focused on **modular architecture, clean code & reusable components** |
+| 📝 Professional in documentation discipline — maintaining **README.md, CHANGELOG.md, DEVLOG.md, DevNotes.md** | 🔧 Workflow-conscious: **ESLint, Prettier, Husky, lint-staged, EditorConfig** integrated for clean commits |
+| 📈 Continuously improving, contributing to open source | 🌍 Striving for **world-class engineering standards** |
 
-## Selected Personal Projects
+---
 
-| Project | Stack | Links |
-| --- | --- | --- |
-| **Frontend Quiz** | React, React Router, Vite | [Live](https://awesome-frontend-quiz-using-react.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React) |
-| **Weather App** | JavaScript, REST API, Fetch, async/await | [Live](https://khusniddin-iskandarov-weather.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather) |
-| **Plants Website** | HTML, Tailwind CSS, JavaScript, Vite | [Live](https://khusniddin-plants-website.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/plants-website) |
-| **Personal Portfolio** | HTML, Tailwind CSS, JavaScript, Vite | [Live](https://modular-portfolio-structure.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/modular-portfolio-structure) |
+<h1 align="center">
+ 💡 Feel free to reach out for collaboration or job opportunities!
+</h1>
 
-## Languages
-- Uzbek — Native
-- Russian — B2
-- English — A1 (currently improving)
+| 🌐 Connect | 🛠️ Featured Projects |
+|-----------|--------------------|
+| 🌎 [Portfolio](https://yourportfolio.com)<br> 💼 [LinkedIn](https://www.linkedin.com/in/khusniddiniskandarov)<br> 📷 [Instagram](https://www.instagram.com/khusniddiniskandarov)<br> 💬 [Telegram](https://t.me/khusniddiniskandarov)<br> 📧 [Email](mailto:kh.sh.iskandarov@gmail.com) | - 🔗 [🌱 Plants Website](https://khusniddin-plants-website.vercel.app) ——> 📂 [Full Repositorie](https://github.com/KhusniddinIskandarov/plants-website) —> 📂 [showcase](https://github.com/KhusniddinIskandarov/plants-website-showcase) —> 📂 [Tags & Releases](https://github.com/KhusniddinIskandarov/plants-website/tags) <br>- 🔗 [Portfolio](https://github.com/yourusername/portfolio) — Built with **React & TailwindCSS**, responsive and modern design. |
 
-## Contact
-- Portfolio: [modular-portfolio-structure.vercel.app](https://modular-portfolio-structure.vercel.app)
-- LinkedIn: [linkedin.com/in/khusniddiniskandarov](https://www.linkedin.com/in/khusniddiniskandarov)
-- Telegram: [@khusniddiniskandarov](https://t.me/khusniddiniskandarov)
-- Email: kh.sh.iskandarov@gmail.com
+---
+
+## 🛠️ Tech stack:
+<h3 align="center">Languages & Frameworks</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white&gradient=red,orange"/>
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white&gradient=blue,cyan"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&gradient=yellow,orange"/>
+  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white&gradient=pink,purple"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white&gradient=purple,indigo"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&gradient=cyan,blue"/>
+  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white&gradient=cyan,blue"/>
+
+</p>
+
+<h3 align="center">Tools: (Workflow & Utilities)</h3>
+<p align="center">
+   <!-- IDE & Version Control (asosiy) -->
+  <img src="https://img.shields.io/badge/VSCode-007ACC?logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
+  <!-- Runtime & Package Management -->
+  <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=white" />
+  <!-- Classic Build Tools (eski, foundational) -->
+  <img src="https://img.shields.io/badge/Webpack-8DD6F9?logo=webpack&logoColor=black" />
+  <img src="https://img.shields.io/badge/Babel-F9DC3E?logo=babel&logoColor=black" />
+  <!-- Modern Build Tools (yangi) -->
+  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" />
+   <!-- Linting & Config -->
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?logo=eslint&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prettier-F7B93E?logo=prettier&logoColor=black" />
+  <img src="https://img.shields.io/badge/eslint--config--prettier-000000?logo=eslint&logoColor=white"/>
+
+  <img src="https://img.shields.io/badge/Husky-000000?logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lint--staged-000000?logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/EditorConfig-FEFEFE?logo=editorconfig&logoColor=black" />
+  <!-- CSS Architecture -->
+  <img src="https://img.shields.io/badge/BEM-000000?logo=css3&logoColor=white" />
+   <!-- UI Libraries -->
+  <img src="https://img.shields.io/badge/Swiper-6332F6?logo=swiper&logoColor=white" />
+  <img src="https://img.shields.io/badge/ScrollReveal-FF6F61?logo=javascript&logoColor=white" />
+</p>
+
+
+---
+
+<!-- GitHub Stats -->
+## 📊 GitHub Stats  
+<p align="center">
+  <a href="https://github.com/KhusniddinIskandarov">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=KhusniddinIskandarov&show_icons=true&theme=tokyonight&count_private=true" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=KhusniddinIskandarov&layout=compact&theme=tokyonight" alt="Languages" />  
+  </a>
+</p>
+
+## 👀 Profile Views
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=KhusniddinIskandarov&style=for-the-badge&color=blue" alt="Profile Views"/>
+</p>
+
+---
+
+<!-- Contribution Diagram -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KhusniddinIskandarov&theme=dracula" alt="Khusniddin's Github Activity Graph">
+</p>
+
+<!-- Closing statement -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Take+Care&height=100&section=footer"/>
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
