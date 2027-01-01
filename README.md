@@ -12,6 +12,8 @@
 
 ## 🚀 Frontend Engineer delivering scalable, performant, and well-documented web applications with a focus on modular architecture, clean code, and reusable components.
 
+Self-taught **Junior Frontend Developer** from Uzbekistan. Learning frontend development and building personal projects since February 2023. Looking for my first commercial role or a structured internship with mentorship, code review, and team tasks.
+
 ## 🧠 About Me  
 
 | 💻 Strong foundation in **HTML, CSS, JavaScript (ES6+)** | 🎨 Skilled in **TailwindCSS + modern UI styling** |
@@ -30,7 +32,7 @@
 
 | 🌐 Connect | 🛠️ Featured Projects |
 |-----------|--------------------|
-| 🌎 [Portfolio](https://modular-portfolio-structure.vercel.app)<br> 💼 [LinkedIn](https://www.linkedin.com/in/khusniddiniskandarov)<br> 📷 [Instagram](https://www.instagram.com/khusniddiniskandarov)<br> 💬 [Telegram](https://t.me/khusniddiniskandarov)<br> 📧 [Email](mailto:kh.sh.iskandarov@gmail.com) | - 🔗 [🌱 Plants Website](https://khusniddin-plants-website.vercel.app) ——> 📂 [Full Repositorie](https://github.com/KhusniddinIskandarov/plants-website) —> 📂 [showcase](https://github.com/KhusniddinIskandarov/plants-website-showcase) —> 📂 [Tags & Releases](https://github.com/KhusniddinIskandarov/plants-website/tags) <br>- 🔗 [Portfolio](https://github.com/KhusniddinIskandarov/modular-portfolio-structure) — Built with **React & TailwindCSS**, responsive and modern design. |
+| 🌐 [**Portfolio**](https://modular-portfolio-structure.vercel.app)<br><br>💼 [LinkedIn](https://www.linkedin.com/in/khusniddiniskandarov)<br> 📷 [Instagram](https://www.instagram.com/khusniddiniskandarov)<br> 💬 [Telegram](https://t.me/khusniddiniskandarov)<br> 📧 [Email](mailto:kh.sh.iskandarov@gmail.com) | 🧩 **Frontend Quiz** (React, React Router, Vite) — [Live](https://awesome-frontend-quiz-using-react.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Awesome-Frontend-Quiz-using-React)<br>🌦️ **Weather App** (JS, REST API, Fetch) — [Live](https://khusniddin-iskandarov-weather.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/Khusniddin-Iskandarov-Weather)<br>🌱 **Plants Website** (HTML, Tailwind, Vite) — [Live](https://khusniddin-plants-website.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/plants-website)<br>💼 **Personal Portfolio** (HTML, Tailwind, Vite) — [Live](https://modular-portfolio-structure.vercel.app) · [Code](https://github.com/KhusniddinIskandarov/modular-portfolio-structure) |
 
 ---
 
@@ -97,6 +99,11 @@
   <img src="https://img.shields.io/badge/Roo_Code-6D28D9?logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/Cline-0EA5E9?logo=visualstudiocode&logoColor=white" />
 </p>
+
+---
+
+## 🌐 Languages
+- **Uzbek** — Native · **Russian** — B2 · **English** — A1 *(currently improving)*
 
 ---
 
